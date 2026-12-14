@@ -1,0 +1,740 @@
+```html
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Quality Tiles | சின்னமனூர் - டைல்ஸ், கிரானைட் & சானிட்டரி பொருட்கள்</title>
+  <meta name="description" content="New Quality Tiles in Chinnamanur offers floor tiles, 600x1200mm carving tiles, bathroom and kitchen wall tiles, heavy duty parking tiles, granite, kadappa stone, sanitary ware, and clay roof tiles & tile adhesives at fair prices." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Noto Sans Tamil & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Tamil"', 'sans-serif'],
+            tamil: ['"Noto Sans Tamil"', '"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base typography and subtle stone background */
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', sans-serif;
+      background-color: #faf9f6;
+      color: #1c1917;
+    }
+    .stone-grid-bg {
+      background-color: #faf9f6;
+      background-image: radial-gradient(#d6d3d1 0.7px, transparent 0.7px), radial-gradient(#d6d3d1 0.7px, #faf9f6 0.7px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+    }
+    .glass-header {
+      background: rgba(23, 21, 20, 0.95);
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-600 selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-stone-950 text-stone-300 text-xs py-2.5 px-4 border-b border-stone-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-amber-400"></i>
+          <span>New Bye-pass Road, Near Registrar Office, Chinnamanur - 625515</span>
+        </span>
+        <!-- Dynamic IST Shop Open/Closed Badge -->
+        <span id="live-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-950/90 text-emerald-300 border border-emerald-700/50">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="live-status-text">Checking Hours...</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+919600571599" class="hover:text-amber-400 transition inline-flex items-center gap-1.5 font-semibold">
+          <i class="fa-solid fa-phone text-amber-400"></i>
+          <span>096005 71599</span>
+        </a>
+
+        <!-- Bilingual Language Toggle -->
+        <div class="inline-flex rounded-lg bg-stone-800 p-0.5 border border-stone-700" role="group" aria-label="Language Selector">
+          <button type="button" onclick="setLanguage('both')" id="btn-lang-both" class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-amber-600 text-white transition">தமிழ் + EN</button>
+          <button type="button" onclick="setLanguage('ta')" id="btn-lang-ta" class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold text-stone-300 hover:text-white transition">தமிழ்</button>
+          <button type="button" onclick="setLanguage('en')" id="btn-lang-en" class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold text-stone-300 hover:text-white transition">English</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 glass-header text-white shadow-lg border-b border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center shadow-md group-hover:scale-105 transition">
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="8" height="8" rx="1.5" />
+              <rect x="13" y="3" width="8" height="8" rx="1.5" />
+              <rect x="3" y="13" width="8" height="8" rx="1.5" />
+              <path d="M13 17h8M17 13v8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <span class="block text-base sm:text-xl font-extrabold tracking-tight text-white leading-none">NEW QUALITY TILES</span>
+            <span class="block text-xs text-amber-400 font-medium mt-0.5">நியூ குவாலிட்டி டைல்ஸ் • சின்னமனூர்</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-stone-200">
+          <a href="#products" class="hover:text-amber-400 transition" data-ta="தயாரிப்புகள்" data-en="Products" data-both="தயாரிப்புகள் / Products">தயாரிப்புகள் / Products</a>
+          <a href="#calculator" class="hover:text-amber-400 transition" data-ta="டைல்ஸ் கணக்கீடு" data-en="Tile Estimator" data-both="கணக்கீடு / Estimator">கணக்கீடு / Estimator</a>
+          <a href="#reviews" class="hover:text-amber-400 transition" data-ta="வாடிக்கையாளர் கருத்து" data-en="Reviews" data-both="கருத்து / Reviews">கருத்து / Reviews</a>
+          <a href="#areas" class="hover:text-amber-400 transition" data-ta="சேவைப் பகுதிகள்" data-en="Service Areas" data-both="பகுதிகள் / Areas">பகுதிகள் / Areas</a>
+          <a href="#contact" class="hover:text-amber-400 transition" data-ta="தொடர்புக்கு" data-en="Contact" data-both="தொடர்பு / Contact">தொடர்பு / Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-2.5">
+          <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20டைல்ஸ்%20மற்றும்%20விலை%20விவரங்கள்%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-3.5 py-2.5 rounded-xl shadow-md transition">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span class="hidden sm:inline">WhatsApp</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-stone-800 text-stone-200 hover:text-white">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-stone-900 border-t border-stone-800 px-4 py-4 space-y-2">
+      <a href="#products" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-stone-200 hover:bg-stone-800 font-medium">தயாரிப்புகள் / Products</a>
+      <a href="#calculator" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-stone-200 hover:bg-stone-800 font-medium">டைல்ஸ் கணக்கீடு / Tile Estimator</a>
+      <a href="#reviews" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-stone-200 hover:bg-stone-800 font-medium">வாடிக்கையாளர் கருத்து / Customer Review</a>
+      <a href="#areas" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-stone-200 hover:bg-stone-800 font-medium">சேவைப் பகுதிகள் / Service Areas</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-stone-200 hover:bg-stone-800 font-medium">முகவரி & தொடர்பு / Contact & Map</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-br from-stone-950 via-stone-900 to-stone-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-semibold">
+            <i class="fa-solid fa-star text-amber-400"></i>
+            <span>5.0 ★ Google Rated • சின்னமனூர், தேனி மாவட்டம்</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            <span class="block text-white lang-ta-block">தரமான டைல்ஸ், கிரானைட் & சானிட்டரி பொருட்கள் நியாயமான விலையில்</span>
+            <span class="block text-amber-400 text-xl sm:text-2xl lg:text-3xl font-bold mt-2 lang-en-block">Quality Tiles, Granite & Sanitary Ware at Fair Prices</span>
+          </h1>
+
+          <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            <span class="block lang-ta-block mb-2">ஃப்ளோர் & 600x1200mm கார்விங் டைல்ஸ், பாத்ரூம் & கிச்சன் வால் டைல்ஸ், ஹெவி டியூட்டி பார்க்கிங் டைல்ஸ், கிரானைட் & கடப்பா கல், சானிட்டரி வேர், மற்றும் கூரை ஓடுகள் & டைல்ஸ் பேஸ்ட் அனைத்தும் ஒரே இடத்தில்.</span>
+            <span class="block text-stone-400 text-sm sm:text-base lang-en-block">Visit New Quality Tiles on New Bye-pass Road, Near Registrar Office, Chinnamanur for floor & 600x1200mm carving tiles, bathroom & kitchen wall tiles, heavy duty parking tiles, granite & kadappa stone, sanitary ware, and clay roof tiles & tile adhesives.</span>
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap gap-3.5 pt-1">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20எங்கள்%20வீட்டிற்கு%20டைல்ஸ்%20விவரம்%20மற்றும்%20விலை%20விவரம்%20வேண்டும்." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-2xl shadow-lg transition">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              <span>WhatsApp-ல் விலை கேட்க</span>
+            </a>
+            <a href="tel:+919600571599" class="inline-flex items-center justify-center gap-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold px-6 py-3.5 rounded-2xl shadow-lg transition">
+              <i class="fa-solid fa-phone"></i>
+              <span>096005 71599</span>
+            </a>
+            <a href="https://maps.google.com/maps?cid=12222495913503570687" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-stone-800 hover:bg-stone-700 border border-stone-700 text-stone-100 font-semibold px-5 py-3.5 rounded-2xl transition">
+              <i class="fa-solid fa-diamond-turn-right text-amber-400"></i>
+              <span>Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean Visual Showroom & Timings Card (No broken image links) -->
+        <div class="lg:col-span-5">
+          <div class="bg-stone-900/90 border border-stone-700/80 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-stone-800 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-amber-400 font-bold">Showroom Highlights</p>
+                <h2 class="text-xl font-extrabold text-white mt-0.5">New Quality Tiles</h2>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 text-xl">
+                <i class="fa-solid fa-border-all"></i>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm">
+              <div class="bg-stone-800/70 border border-stone-700/60 rounded-2xl p-3.5">
+                <p class="text-amber-400 font-extrabold text-base">600x1200 mm</p>
+                <p class="text-xs text-stone-300 mt-0.5">Carving & Floor Tiles</p>
+              </div>
+              <div class="bg-stone-800/70 border border-stone-700/60 rounded-2xl p-3.5">
+                <p class="text-amber-400 font-extrabold text-base">Stone & Bath</p>
+                <p class="text-xs text-stone-300 mt-0.5">Granite, Kadappa & Sanitary</p>
+              </div>
+            </div>
+
+            <div class="bg-stone-950/70 border border-stone-800 rounded-2xl p-4 space-y-2 text-xs sm:text-sm">
+              <p class="font-bold text-amber-400 flex items-center gap-2">
+                <i class="fa-regular fa-clock"></i>
+                <span>கடை திறந்திருக்கும் நேரம் / Store Hours</span>
+              </p>
+              <div class="flex justify-between text-stone-200">
+                <span>திங்கள் – சனி (Mon – Sat)</span>
+                <span class="font-semibold text-white">9:00 AM – 8:00 PM</span>
+              </div>
+              <div class="flex justify-between text-stone-200">
+                <span>ஞாயிறு (Sunday)</span>
+                <span class="font-semibold text-white">9:00 AM – 1:00 PM</span>
+              </div>
+            </div>
+
+            <div class="text-xs text-stone-400 flex items-start gap-2">
+              <i class="fa-solid fa-map-pin text-amber-400 mt-0.5"></i>
+              <span>New Bye-pass Road, Near Registrar Office, Chinnamanur - 625515, Theni District, Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections / Products Section -->
+  <section id="products" class="py-16 md:py-20 stone-grid-bg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-amber-800 font-bold text-xs uppercase tracking-widest bg-amber-100 border border-amber-200 px-3.5 py-1 rounded-full">Collections • எங்கள் தயாரிப்புகள்</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-stone-900 mt-3">
+          <span class="lang-ta-block">6 முக்கியப் பிரிவுகளில் தரமான கலெக்ஷன்கள்</span>
+          <span class="block text-lg sm:text-xl font-semibold text-stone-600 mt-1 lang-en-block">Complete Tiles, Stone, Sanitary & Roofing Collections</span>
+        </h2>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mb-10" id="category-filters">
+        <button type="button" onclick="filterProducts('all')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-900 text-white shadow-sm transition" data-cat="all">அனைத்தும் / All (6)</button>
+        <button type="button" onclick="filterProducts('floor')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-500 transition" data-cat="floor">Floor & Carving Tiles</button>
+        <button type="button" onclick="filterProducts('wall')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-500 transition" data-cat="wall">Bathroom & Kitchen Wall</button>
+        <button type="button" onclick="filterProducts('parking')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-500 transition" data-cat="parking">Heavy Duty Parking</button>
+        <button type="button" onclick="filterProducts('stone')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-500 transition" data-cat="stone">Granite & Kadappa</button>
+        <button type="button" onclick="filterProducts('sanitary-roof')" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-500 transition" data-cat="sanitary-roof">Sanitary & Roof Tiles</button>
+      </div>
+
+      <!-- 6 Visual Product Cards -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- 1. Floor & 600x1200mm Carving Tiles -->
+        <article class="product-card bg-white rounded-3xl p-6 shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col justify-between" data-category="floor">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-800 border border-stone-200">600x1200 mm & 2x2</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-stone-900">Floor & 600x1200mm Carving Tiles</h3>
+            <p class="text-xs font-bold text-amber-700 mt-0.5">ஃப்ளோர் & 600x1200mm கார்விங் டைல்ஸ்</p>
+            <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+              ஹால், படுக்கையறை மற்றும் வரவேற்பறைக்கு ஏற்ற Glossy, Matte மற்றும் 600x1200mm Carving ஃப்ளோர் டைல்ஸ் பல நவீன டிசைன்களில்.
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20Floor%20%26%20600x1200mm%20Carving%20Tiles%20விவரம்%20மற்றும்%20விலை%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-emerald-600 text-white text-sm font-semibold py-3 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp-ல் விவரம் கேட்க</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. Bathroom & Kitchen Wall Tiles -->
+        <article class="product-card bg-white rounded-3xl p-6 shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col justify-between" data-category="wall">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-sink"></i>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-800 border border-stone-200">Bath & Kitchen</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-stone-900">Bathroom & Kitchen Wall Tiles</h3>
+            <p class="text-xs font-bold text-amber-700 mt-0.5">பாத்ரூம் & கிச்சன் வால் டைல்ஸ்</p>
+            <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+              குளியலறை மற்றும் சமையலறை சுவர்களுக்கு ஏற்ற எளிதில் சுத்தம் செய்யக்கூடிய டிசைனர் மற்றும் ஹைலைட்டர் வால் டைல்ஸ்.
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20Bathroom%20%26%20Kitchen%20Wall%20Tiles%20விவரம்%20மற்றும்%20விலை%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-emerald-600 text-white text-sm font-semibold py-3 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp-ல் விவரம் கேட்க</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. Heavy Duty Parking Tiles -->
+        <article class="product-card bg-white rounded-3xl p-6 shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col justify-between" data-category="parking">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-stone-200 text-stone-800 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-car-side"></i>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-800 border border-stone-200">Anti-Skid</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-stone-900">Heavy Duty Parking Tiles</h3>
+            <p class="text-xs font-bold text-amber-700 mt-0.5">ஹெவி டியூட்டி பார்க்கிங் டைல்ஸ்</p>
+            <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+              கார் பார்க்கிங், போர்டிகோ மற்றும் முற்றம் பகுதிகளுக்கு ஏற்ற உறுதியான, வழுக்காத (Anti-Skid) ஹெவி டியூட்டி டைல்ஸ்.
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20Heavy%20Duty%20Parking%20Tiles%20விவரம்%20மற்றும்%20விலை%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-emerald-600 text-white text-sm font-semibold py-3 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp-ல் விவரம் கேட்க</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 4. Granite & Kadappa Stone -->
+        <article class="product-card bg-white rounded-3xl p-6 shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col justify-between" data-category="stone">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-stone-800 text-amber-400 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-gem"></i>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-800 border border-stone-200">Natural Stone</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-stone-900">Granite & Kadappa Stone</h3>
+            <p class="text-xs font-bold text-amber-700 mt-0.5">கிரானைட் & கடப்பா கல்</p>
+            <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+              சமையலறை மேடை (Kitchen Countertop), படிக்கட்டுகள் மற்றும் தரைத்தளத்திற்கு ஏற்ற தரமான கிரானைட் மற்றும் கடப்பா கல்.
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20Granite%20%26%20Kadappa%20Stone%20விவரம்%20மற்றும்%20விலை%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-emerald-600 text-white text-sm font-semibold py-3 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp-ல் விவரம் கேட்க</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 5. Sanitary Ware -->
+        <article class="product-card bg-white rounded-3xl p-6 shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col justify-between" data-category="sanitary-roof">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-bath"></i>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-800 border border-stone-200">Sanitary Ware</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-stone-900">Sanitary Ware</h3>
+            <p class="text-xs font-bold text-amber-700 mt-0.5">சானிட்டரி வேர் (Sanitary Ware)</p>
+            <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+              நவீன மாடல் வாஷ் பேசின்கள், கிளாசெட்டுகள் மற்றும் குளியலறைக்குத் தேவையான தரமான சானிட்டரி பொருட்கள்.
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20Sanitary%20Ware%20விவரம்%20மற்றும்%20விலை%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-emerald-600 text-white text-sm font-semibold py-3 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp-ல் விவரம் கேட்க</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 6. Clay Roof Tiles & Tile Adhesives -->
+        <article class="product-card bg-white rounded-3xl p-6 shadow-md hover:shadow-xl border border-stone-200/80 transition flex flex-col justify-between" data-category="sanitary-roof">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-house-chimney"></i>
+              </div>
+              <span class="text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-800 border border-stone-200">Roof & Adhesives</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-stone-900">Clay Roof Tiles & Tile Adhesives</h3>
+            <p class="text-xs font-bold text-amber-700 mt-0.5">கூரை ஓடுகள் & டைல்ஸ் பேஸ்ட்</p>
+            <p class="text-sm text-stone-600 mt-3 leading-relaxed">
+              வீட்டின் கூரை மற்றும் எலிவேஷனுக்கு ஏற்ற களிமண் கூரை ஓடுகள் (Clay Roof Tiles) மற்றும் வலுவான டைல்ஸ் ஒட்டும் பேஸ்ட் (Tile Adhesives).
+            </p>
+          </div>
+          <div class="mt-6">
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20Clay%20Roof%20Tiles%20%26%20Tile%20Adhesives%20விவரம்%20மற்றும்%20விலை%20தெரிந்து%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-emerald-600 text-white text-sm font-semibold py-3 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp-ல் விவரம் கேட்க</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Tile Area Estimator -->
+  <section id="calculator" class="py-16 bg-amber-50/80 border-y border-amber-200/70">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-xl border border-stone-200 overflow-hidden">
+        <div class="bg-stone-900 text-white px-6 sm:px-8 py-6 flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400 text-xl shrink-0">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold">டைல்ஸ் கணக்கிடும் கருவி / Tile Area Estimator</h2>
+            <p class="text-xs sm:text-sm text-stone-300 mt-0.5">நீளம் & அகலம் (Feet) உள்ளிட்டு சதுர அடி மற்றும் தோராய பாக்ஸ் எண்ணிக்கையைக் கணக்கிடுங்கள்</p>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 grid md:grid-cols-2 gap-8 items-center">
+          <div class="space-y-4">
+            <div>
+              <label for="room-length" class="block text-sm font-bold text-stone-800 mb-1.5">நீளம் / Length (Feet)</label>
+              <input type="number" id="room-length" value="12" min="1" step="0.5" oninput="calculateTiles()" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none text-stone-900 font-semibold" />
+            </div>
+            <div>
+              <label for="room-width" class="block text-sm font-bold text-stone-800 mb-1.5">அகலம் / Width (Feet)</label>
+              <input type="number" id="room-width" value="10" min="1" step="0.5" oninput="calculateTiles()" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none text-stone-900 font-semibold" />
+            </div>
+            <div>
+              <label for="tile-size" class="block text-sm font-bold text-stone-800 mb-1.5">டைல்ஸ் அளவு / Tile Size</label>
+              <select id="tile-size" onchange="calculateTiles()" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none text-stone-900 font-semibold bg-white">
+                <option value="15.5">600x1200 mm Carving / Floor (~15.5 Sq.ft / Box)</option>
+                <option value="16">2x2 Feet Floor (~16 Sq.ft / Box)</option>
+                <option value="9">Heavy Duty Parking (~9 Sq.ft / Box)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 space-y-4">
+            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+              <span class="text-sm font-medium text-stone-600">மொத்த பரப்பளவு (Total Area):</span>
+              <span id="calc-sqft" class="text-xl font-extrabold text-stone-900">120 Sq.ft</span>
+            </div>
+            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+              <span class="text-sm font-medium text-stone-600">+5% கழிவுடன் (With 5% Wastage):</span>
+              <span id="calc-wastage-sqft" class="text-lg font-bold text-amber-700">126 Sq.ft</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-sm font-bold text-stone-800">தோராய பாக்ஸ்கள் (Approx. Boxes):</span>
+              <span id="calc-boxes" class="text-2xl font-extrabold text-emerald-700">9 Boxes</span>
+            </div>
+            <p class="text-[11px] text-stone-500">* இது தோராயமான அளவு மட்டுமே. துல்லியமான கணக்கிற்கு எங்களைத் தொடர்பு கொள்ளவும்.</p>
+            <a id="calc-whatsapp-btn" href="https://wa.me/919600571599" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-5 rounded-xl shadow-md transition">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>இந்த அளவிற்கு WhatsApp-ல் விலை கேட்க</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Review Section -->
+  <section id="reviews" class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-amber-800 font-bold text-xs uppercase tracking-widest bg-amber-100 border border-amber-200 px-3.5 py-1 rounded-full">Customer Review • வாடிக்கையாளர் கருத்து</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-3">Google-ல் எங்கள் வாடிக்கையாளர்களின் மதிப்புரை</h2>
+      </div>
+
+      <div class="bg-stone-50 border border-stone-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-full bg-amber-600 text-white font-extrabold flex items-center justify-center text-lg">S</div>
+            <div>
+              <h3 class="font-extrabold text-stone-900 text-base">selvaraj s</h3>
+              <p class="text-xs text-stone-500">Google Customer • 5.0 ★ Rating</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-1 text-amber-500 text-base" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+
+        <p class="text-stone-700 text-base leading-relaxed">
+          "New Quality Tiles கடையில் தரமான மற்றும் அழகான டைல்ஸ் கலெக்ஷன்கள் சிறந்த விலையில் கிடைக்கின்றன. வாடிக்கையாளர்களிடம் அன்பான அணுகுமுறை மற்றும் சிறப்பான சேவை வழங்குகிறார்கள். மிகவும் அருமையான கடை!"
+        </p>
+
+        <div class="mt-6 pt-5 border-t border-stone-200 flex flex-wrap items-center justify-between gap-3">
+          <span class="text-xs font-semibold text-stone-600">5.0 / 5.0 Stars Verified on Google</span>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJ287FpxARBzsR_zoLmUYHn6k" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-stone-900 hover:bg-amber-600 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition">
+            <i class="fa-solid fa-pen-to-square"></i>
+            <span>Google-ல் கருத்து எழுத / Write a Review</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas Section -->
+  <section id="areas" class="py-16 bg-stone-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-8">
+        <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Service Areas • சேவைப் பகுதிகள்</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">சின்னமனூர் மற்றும் சுற்றுவட்டாரப் பகுதிகளில் சேவை</h2>
+        <p class="text-stone-300 text-sm sm:text-base mt-2 leading-relaxed">
+          கீழ்க்கண்ட ஊர்களில் உள்ள வீடு கட்டுவோர், கட்டிடக் கலைஞர்கள் மற்றும் ஒப்பந்ததாரர்களுக்குத் தரமான டைல்ஸ், கிரானைட் மற்றும் சானிட்டரி பொருட்கள் வழங்குகிறோம்:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
+        <div class="bg-amber-500/15 border border-amber-500/40 rounded-2xl p-4">
+          <p class="font-bold text-amber-300 text-sm">சின்னமனூர்</p>
+          <p class="text-xs text-stone-200 mt-0.5">Chinnamanur</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">உத்தமபாளையம்</p>
+          <p class="text-xs text-stone-400 mt-0.5">Uthamapalayam</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">குச்சனூர்</p>
+          <p class="text-xs text-stone-400 mt-0.5">Kuchanur</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">ஓடைப்பட்டி</p>
+          <p class="text-xs text-stone-400 mt-0.5">Odaipatti</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">மார்க்கையன்கோட்டை</p>
+          <p class="text-xs text-stone-400 mt-0.5">Markayankottai</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">சீலையம்பட்டி</p>
+          <p class="text-xs text-stone-400 mt-0.5">Seelayampatti</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">பூமலைக்குண்டு</p>
+          <p class="text-xs text-stone-400 mt-0.5">Poomalaikundu</p>
+        </div>
+        <div class="bg-stone-800/80 border border-stone-700 rounded-2xl p-4">
+          <p class="font-bold text-white text-sm">எரசக்கநாயக்கனூர்</p>
+          <p class="text-xs text-stone-400 mt-0.5">Erasakkanayackanur</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="contact" class="py-16 bg-stone-100 border-t border-stone-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-amber-800 font-bold text-xs uppercase tracking-widest bg-amber-100 border border-amber-200 px-3.5 py-1 rounded-full">Contact & Location • தொடர்பு & முகவரி</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-3">New Quality Tiles — சின்னமனூர்</h2>
+      </div>
+
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-stone-200 grid md:grid-cols-2 gap-8">
+        <div class="space-y-5">
+          <div class="flex items-start gap-3.5">
+            <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 text-lg">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-stone-900 text-base">முகவரி / Address</h3>
+              <p class="text-sm text-stone-600 mt-1 leading-relaxed">
+                New Quality Tiles,<br />
+                New Bye-pass Road, Near Registrar Office,<br />
+                Chinnamanur - 625515, Theni District, Tamil Nadu
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 text-lg">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-stone-900 text-base">தொலைபேசி & WhatsApp</h3>
+              <p class="text-sm text-stone-700 mt-1">
+                <a href="tel:+919600571599" class="font-extrabold text-stone-900 hover:text-amber-600 text-base">096005 71599</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-between space-y-5">
+          <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4 space-y-2 text-sm">
+            <h3 class="font-bold text-stone-900 flex items-center gap-2">
+              <i class="fa-regular fa-clock text-amber-600"></i>
+              <span>திறந்திருக்கும் நேரம் / Opening Hours</span>
+            </h3>
+            <div class="flex justify-between text-stone-700">
+              <span>திங்கள் – சனி (Mon – Sat):</span>
+              <span class="font-semibold text-stone-900">9:00 AM – 8:00 PM</span>
+            </div>
+            <div class="flex justify-between text-stone-700">
+              <span>ஞாயிறு (Sunday):</span>
+              <span class="font-semibold text-stone-900">9:00 AM – 1:00 PM</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="https://maps.google.com/maps?cid=12222495913503570687" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Google Maps</span>
+            </a>
+            <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20தொடர்பு%20கொள்ள%20விரும்புகிறேன்." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>WhatsApp Chat</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-stone-950 text-stone-400 py-8 border-t border-stone-800 pb-24 md:pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="text-white font-extrabold text-base">NEW QUALITY TILES • நியூ குவாலிட்டி டைல்ஸ்</p>
+        <p class="text-xs text-stone-400 mt-1">New Bye-pass Road, Near Registrar Office, Chinnamanur - 625515, Theni District, Tamil Nadu</p>
+      </div>
+      <p class="text-xs text-stone-500">© <span id="current-year"></span> New Quality Tiles. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Call & WhatsApp Buttons -->
+  <div class="fixed bottom-4 right-4 z-50 flex items-center gap-2.5">
+    <a href="tel:+919600571599" aria-label="Call 096005 71599" class="inline-flex items-center justify-center gap-2 bg-stone-900 hover:bg-stone-800 text-white border border-stone-700 font-bold px-4 py-3 rounded-full shadow-2xl transition">
+      <i class="fa-solid fa-phone text-amber-400"></i>
+      <span class="text-xs sm:text-sm">Call</span>
+    </a>
+    <a href="https://wa.me/919600571599?text=வணக்கம்%20New%20Quality%20Tiles!%20டைல்ஸ்%20விவரங்கள்%20வேண்டும்." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-3 rounded-full shadow-2xl transition">
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+      <span class="text-xs sm:text-sm">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Update copyright year safely
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', function () {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Live IST shop status (Mon-Sat 9 AM - 8 PM, Sun 9 AM - 1 PM)
+    function updateShopStatus() {
+      try {
+        const now = new Date();
+        const istString = now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' });
+        const istDate = new Date(istString);
+        const day = istDate.getDay();
+        const minutesOfDay = istDate.getHours() * 60 + istDate.getMinutes();
+
+        const badge = document.getElementById('live-status-badge');
+        const statusText = document.getElementById('live-status-text');
+        const dot = badge.querySelector('span');
+
+        const isOpen = day === 0
+          ? (minutesOfDay >= 540 && minutesOfDay < 780)
+          : (minutesOfDay >= 540 && minutesOfDay < 1200);
+
+        if (isOpen) {
+          badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-950/90 text-emerald-300 border border-emerald-700/50';
+          dot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+          statusText.textContent = day === 0 ? 'Open Now • 1:00 PM வரை திறந்திருக்கும்' : 'Open Now • 8:00 PM வரை திறந்திருக்கும்';
+        } else {
+          badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-rose-950/90 text-rose-300 border border-rose-700/50';
+          dot.className = 'w-2 h-2 rounded-full bg-rose-400';
+          statusText.textContent = 'Closed Now • காலை 9:00 மணிக்கு திறக்கும்';
+        }
+      } catch (err) {
+        document.getElementById('live-status-text').textContent = 'Mon-Sat: 9 AM - 8 PM';
+      }
+    }
+    updateShopStatus();
+
+    // Language toggle handler ('both', 'ta', 'en')
+    function setLanguage(mode) {
+      ['both', 'ta', 'en'].forEach(function (key) {
+        const btn = document.getElementById('btn-lang-' + key);
+        if (!btn) return;
+        if (key === mode) {
+          btn.className = 'px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-amber-600 text-white transition';
+        } else {
+          btn.className = 'px-2.5 py-0.5 rounded-md text-[11px] font-semibold text-stone-300 hover:text-white transition';
+        }
+      });
+
+      document.querySelectorAll('.lang-ta-block').forEach(function (el) {
+        el.classList.toggle('hidden', mode === 'en');
+      });
+      document.querySelectorAll('.lang-en-block').forEach(function (el) {
+        el.classList.toggle('hidden', mode === 'ta');
+      });
+      document.querySelectorAll('[data-' + mode + ']').forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + mode);
+      });
+    }
+
+    // Collection category filter
+    function filterProducts(category) {
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        const isSelected = btn.getAttribute('data-cat') === category;
+        btn.className = isSelected
+          ? 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-900 text-white shadow-sm transition'
+          : 'filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-amber-500 transition';
+      });
+
+      document.querySelectorAll('.product-card').forEach(function (card) {
+        const match = category === 'all' || card.getAttribute('data-category') === category;
+        card.style.display = match ? 'flex' : 'none';
+      });
+    }
+
+    // Tile estimator calculation
+    function calculateTiles() {
+      const lengthVal = parseFloat(document.getElementById('room-length').value);
+      const widthVal = parseFloat(document.getElementById('room-width').value);
+      const length = Number.isFinite(lengthVal) && lengthVal > 0 ? lengthVal : 0;
+      const width = Number.isFinite(widthVal) && widthVal > 0 ? widthVal : 0;
+      const sqftPerBox = parseFloat(document.getElementById('tile-size').value) || 15.5;
+
+      const area = Math.round(length * width * 10) / 10;
+      const wastageArea = Math.ceil(area * 1.05);
+      const boxes = area > 0 ? Math.ceil(wastageArea / sqftPerBox) : 0;
+
+      document.getElementById('calc-sqft').textContent = area + ' Sq.ft';
+      document.getElementById('calc-wastage-sqft').textContent = wastageArea + ' Sq.ft';
+      document.getElementById('calc-boxes').textContent = boxes + ' Boxes';
+
+      const sizeSelect = document.getElementById('tile-size');
+      const selectedLabel = sizeSelect.options[sizeSelect.selectedIndex].text.split('(')[0].trim();
+      const message = 'வணக்கம் New Quality Tiles! அறை அளவு: ' + length + 'ft x ' + width + 'ft (' + area + ' Sq.ft). ' + selectedLabel + ' சுமார் ' + boxes + ' பாக்ஸ்கள் தேவை. விலை விவரம் அனுப்பவும்.';
+      document.getElementById('calc-whatsapp-btn').href = 'https://wa.me/919600571599?text=' + encodeURIComponent(message);
+    }
+    calculateTiles();
+  </script>
+</body>
+</html>
+```
